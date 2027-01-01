@@ -1,5 +1,4 @@
-import re
-from typing import Dict, Any, List
+from typing import Dict, Any
 from backend.app.schemas import ChatResponse, SourceCitation
 from backend.app.services.retrieval import HybridRetriever, ROLE_COLLECTIONS
 from backend.app.services.sql_rag import sql_rag_chain

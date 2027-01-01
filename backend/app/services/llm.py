@@ -1,4 +1,3 @@
-import os
 from groq import Groq
 from backend.app.config import settings
 

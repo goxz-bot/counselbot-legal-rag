@@ -1,0 +1,6 @@
+target-version = "py312"
+exclude = [".venv", "frontend", "backend/qdrant_storage"]
+
+[lint]
+select = ["E", "F"]
+ignore = ["E501"]

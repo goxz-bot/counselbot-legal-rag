@@ -1,4 +1,3 @@
-import time
 from backend.app.services.retrieval import HybridRetriever
 
 def run_retrieval_comparison():

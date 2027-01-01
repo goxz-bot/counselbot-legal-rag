@@ -1,12 +1,10 @@
-import os
 import json
 import logging
 from typing import List, Dict, Any
 from pathlib import Path
 from qdrant_client import QdrantClient
 from qdrant_client.models import (
-    Distance, VectorParams, SparseVectorParams, PointStruct,
-    Filter, FieldCondition, MatchValue, MatchAny
+    Distance, VectorParams, SparseVectorParams, PointStruct
 )
 from fastembed import TextEmbedding, SparseTextEmbedding
 from docling.document_converter import DocumentConverter

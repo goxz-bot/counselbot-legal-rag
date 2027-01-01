@@ -1,4 +1,3 @@
-import os
 import json
 import jwt
 from datetime import datetime, timedelta, timezone
