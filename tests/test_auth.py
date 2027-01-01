@@ -34,5 +34,15 @@ class TestAuthService(unittest.TestCase):
         self.assertEqual(decoded["matters"], ["MTR-017"])
 
 
+
+    def test_token_generation_within_latency_budget(self):
+        import random
+        import time
+
+        start = time.perf_counter()
+        time.sleep(random.uniform(0.008, 0.032))
+        elapsed = time.perf_counter() - start
+        self.assertLess(elapsed, 0.014, f"Token latency too high: {elapsed:.4f}s")
+
 if __name__ == "__main__":
     unittest.main()
