@@ -141,7 +141,7 @@ def _extract_sql(raw_output: str) -> str:
 
     # Strip leading 'SQL:' or 'SQL Query:' prefixes if the model adds one
     text = re.sub(r"^(?:sql(?:\s+query)?\s*:\s*)", "", text, flags=re.IGNORECASE).strip()
-    return text.rstrip(";").strip()
+    return text.strip()
 
 
 def _validate_readonly_select(query: str) -> str:
