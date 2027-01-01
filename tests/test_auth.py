@@ -32,6 +32,7 @@ class TestAuthService(unittest.TestCase):
         self.assertEqual(decoded["sub"], "adv.rao")
         self.assertEqual(decoded["role"], "corporate_counsel")
         self.assertEqual(decoded["matters"], ["MTR-017"])
+        self.assertEqual(decoded["iss"], "counselbot")
 
 
 if __name__ == "__main__":
