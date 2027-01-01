@@ -34,5 +34,16 @@ class TestAuthService(unittest.TestCase):
         self.assertEqual(decoded["matters"], ["MTR-017"])
 
 
+
+
+class TestFormatters(unittest.TestCase):
+    def test_format_inr_lakh_and_crore(self):
+        from backend.app.services.formatters import format_inr_lakh
+
+        self.assertEqual(format_inr_lakh(45.5), "INR 45.50 Lakh")
+        self.assertEqual(format_inr_lakh(250.0), "INR 2.50 Cr")
+        with self.assertRaises(ValueError):
+            format_inr_lakh(-1.0)
+
 if __name__ == "__main__":
     unittest.main()
